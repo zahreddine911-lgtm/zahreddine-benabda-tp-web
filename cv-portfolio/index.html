@@ -1,80 +1,136 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zahreddine Benabda - Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <header>
-        <h2>Zahreddine Benabda</h2>
-        <nav>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+<header>
+    <h1>Zahreddine Benabda</h1>
+    <p>Student and Video Editor</p>
 
-    <section class="home">
-        <img src="images/IMG_3982.jpeg" alt="My Photo">
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-        <h1>Hello, I'm Zahreddine</h1>
-        <h3>Student and Video Editor</h3>
+<main>
 
-        <p>Welcome to my personal portfolio website.</p>
-    </section>
+<section class="home">
+    <img src="images/IMG_3982.jpeg"
+         class="photo-profil"
+         alt="My profile photo">
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            My name is Zahreddine Benabda.
-            I am a second year student at ESEN,
-            studying Management Information Technology.
-            I am interested in video editing and digital creation.
-        </p>
-    </section>
+    <h2>Hello, I'm Zahreddine!</h2>
+    <p>Welcome to my personal portfolio.</p>
+    <p>I am interested in video editing and digital creation.</p>
+</section>
 
-    <section id="skills">
-        <h2>My Skills</h2>
-        <p>HTML and CSS</p>
-        <p>DaVinci Resolve</p>
-        <p>Adobe Premiere Pro</p>
-        <p>Adobe After Effects</p>
-        <p>Video Editing and Color Grading</p>
-    </section>
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        My name is Zahreddine Benabda.
+        I am a second year student at ESEN,
+        studying Management Information Technology.
+        I am passionate about video editing and digital creation.
+    </p>
+</section>
 
-    <section id="projects">
-        <h2>My Projects</h2>
+<section id="education">
+    <h2>My Education</h2>
+    <h3>ESEN - Manouba</h3>
+    <p>Second Year Bachelor's Degree</p>
+    <p>Management Information Technology</p>
+</section>
 
-        <div class="project">
-            <h3>Travel Video - Iceland</h3>
-            <p>A short travel video edited by me.</p>
-        </div>
+<section id="experience">
+    <h2>My Experience</h2>
 
-        <div class="project">
-            <h3>Travel Video - Japan</h3>
-            <p>A short video showing my editing skills.</p>
-        </div>
+    <h3>Personal Video Editing Projects</h3>
+    <p>
+        I have worked on personal video editing projects
+        using DaVinci Resolve, Premiere Pro and After Effects.
+    </p>
 
-        <div class="project">
-            <h3>University Project</h3>
-            <p>A video created for a university page.</p>
-        </div>
-    </section>
+    <h3>University Projects</h3>
+    <p>
+        I have created video content for university projects
+        and university social media pages.
+    </p>
+</section>
 
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>You can contact me for video editing projects.</p>
-    </section>
+<section id="skills">
+    <h2>My Skills</h2>
 
-    <footer>
-        <p>© <span id="year"></span> Zahreddine Benabda</p>
-    </footer>
+    <ul>
+        <li>HTML and CSS</li>
+        <li>DaVinci Resolve</li>
+        <li>Adobe Premiere Pro</li>
+        <li>Adobe After Effects</li>
+        <li>Video Editing</li>
+        <li>Color Grading</li>
+    </ul>
+</section>
 
-    <script src="js/script.js"></script>
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project">
+        <h3>Travel Video - Iceland</h3>
+        <p>A short travel video edited by me.</p>
+    </div>
+
+    <div class="project">
+        <h3>Travel Video - Japan</h3>
+        <p>A short video showing my editing skills.</p>
+    </div>
+
+    <div class="project">
+        <h3>University Project</h3>
+        <p>A video created for a university page.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>You can contact me for video editing projects.</p>
+
+    <form id="contact-form">
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+</section>
+
+</main>
+
+<button id="dark-button">Dark Mode</button>
+<button id="top-button">Back to Top</button>
+
+<footer>
+    <p>© <span id="year"></span> Zahreddine Benabda</p>
+</footer>
+
+<script src="js/script.js"></script>
 
 </body>
 </html>
