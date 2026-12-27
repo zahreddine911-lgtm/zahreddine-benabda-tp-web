@@ -1,10 +1,10 @@
 
-// Display the current year
+
 document.getElementById("year").innerHTML =
     new Date().getFullYear();
 
 
-// Contact form validation
+
 let form = document.getElementById("contact-form");
 
 form.addEventListener("submit", function(event) {
@@ -18,7 +18,7 @@ form.addEventListener("submit", function(event) {
 });
 
 
-// Dark mode
+
 let darkButton = document.getElementById("dark-button");
 
 darkButton.addEventListener("click", function() {
