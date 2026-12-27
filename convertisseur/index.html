@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Converter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>Smart Converter</h1>
+            <p>Convert anything, anytime.</p>
+        </header>
+
+        <h3>Select Category</h3>
+
+        <div class="categories">
+            <button class="category active" data-category="length">Length</button>
+            <button class="category" data-category="weight">Weight</button>
+            <button class="category" data-category="temperature">Temperature</button>
+        </div>
+
+        <div class="converter">
+
+            <label for="value">Enter Value</label>
+            <input type="number" id="value" placeholder="Enter a number">
+
+            <div class="unit-box">
+
+                <div>
+                    <label for="from-unit">From</label>
+                    <select id="from-unit"></select>
+                </div>
+
+                <button id="swap-button" title="Swap units">⇄</button>
+
+                <div>
+                    <label for="to-unit">To</label>
+                    <select id="to-unit"></select>
+                </div>
+
+            </div>
+
+            <button id="convert-button">Convert Now</button>
+
+            <div class="result-box">
+                <p>Your Result</p>
+                <h2 id="result">0.00</h2>
+            </div>
+
+        </div>
+
+        <footer>
+            Smart Converter © 2026
+        </footer>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
